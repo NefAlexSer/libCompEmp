@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CEConsole/CEConsole.csproj" Id="0bd7c964-38ff-4b17-8b28-c4bb839bbe1f">
+    <BuildDependency Project="libCompEmp/libCompEmp.csproj" />
+  </Project>
+  <Project Path="libCompEmp.Tests/libCompEmp.Tests.csproj" Id="b1a42336-3581-460e-a7bf-3c71eaa95fe5" />
+  <Project Path="libCompEmp/libCompEmp.csproj" />
+</Solution>
